@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASHHAR DIGITAL BUSINESS</title>
+<style>
+:root{--bg:#07152e;--card:#102b50;--text:#fff;--gold:#ffce28}
+body.light{--bg:#f1f5fb;--card:#fff;--text:#10203a}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+header{background:#091d3c;padding:16px;text-align:center;position:sticky;top:0;z-index:5}
+.logo{font-size:25px;font-weight:bold;color:var(--gold)}
+nav{margin-top:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+nav a{color:white;text-decoration:none;font-size:13px}
+button,.btn{border:0;padding:12px 18px;background:var(--gold);color:#07152e;border-radius:8px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;margin:5px}
+.hero{text-align:center;padding:60px 15px;background:linear-gradient(130deg,#07152e,#075fc0);color:white}
+.hero h1{font-size:32px}.hero span{color:var(--gold)}
+section{padding:32px 15px;text-align:center}
+h2{color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.card{background:var(--card);padding:20px 12px;border-radius:12px;border:1px solid #31537d}
+.card h3{color:var(--gold)}
+.price{font-size:22px;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;margin:7px 0;border-radius:8px;border:1px solid #999;font-size:15px}
+form{max-width:450px;margin:auto;background:var(--card);padding:18px;border-radius:12px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery div{background:var(--card);padding:25px 5px;border-radius:10px}
+.faq{background:var(--card);padding:15px;margin:10px auto;max-width:600px;border-radius:9px;text-align:left}
+footer{background:#041020;color:white;text-align:center;padding:25px}
+.small{font-size:13px;opacity:.8}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">👑 ASHHAR</div><div style="color:white">DIGITAL BUSINESS</div>
+ <p style="color:white">Learn • Create • Earn</p>
+ <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <button onclick="document.body.classList.toggle('light')">🌙 Theme</button>
+</header>
+<div class="hero" id="home">
+ <h1>Welcome to <span>ASHHAR</span></h1><h1>DIGITAL BUSINESS</h1>
+ <p>Your Digital Growth Partner</p><p>Learn • Create • Earn</p>
+ <a class="btn" href="#services">Explore Services</a><a class="btn" href="#contact">Contact Us</a>
+</div>
+<section id="services"><h2>Our Services</h2>
+ <input id="search" placeholder="Search services..." oninput="filterServices()">
+ <div class="cards" id="serviceList">
+  <div class="card"><h3>🎨 Graphic Design</h3><p>Posters, banners and logos</p></div>
+  <div class="card"><h3>🎬 Video Editing</h3><p>Reels, Shorts and video ads</p></div>
+  <div class="card"><h3>💻 Website Making</h3><p>Business and personal websites</p></div>
+  <div class="card"><h3>📱 Social Media</h3><p>Social media content</p></div>
+  <div class="card"><h3>🤖 AI Services</h3><p>Creative AI solutions</p></div>
+ </div>
+</section>
+<section id="prices"><h2>Example Price List</h2><p class="small">Confirm the final price before accepting an order.</p>
+ <div class="cards">
+  <div class="card"><h3>Poster Design</h3><p class="price">₹99+</p></div>
+  <div class="card"><h3>Video Editing</h3><p class="price">₹149+</p></div>
+  <div class="card"><h3>Basic Website</h3><p class="price">₹499+</p></div>
+  <div class="card"><h3>Logo Design</h3><p class="price">₹199+</p></div>
+ </div>
+</section>
+<section id="portfolio"><h2>Our Portfolio</h2><p>Sample categories — add your own completed work here.</p>
+ <div class="gallery"><div>🎨<h3>Poster Design</h3></div><div>🎬<h3>Video Editing</h3></div><div>💻<h3>Website Design</h3></div><div>📱<h3>Social Media</h3></div></div>
+</section>
+<section id="about"><h2>About Us</h2><div class="card"><h3>ASHHAR DIGITAL BUSINESS</h3><p>We aim to provide creative digital services for individuals and small businesses.</p><p>Our mission: Learn • Create • Grow</p></div></section>
+<section id="contact"><h2>Place Your Order</h2><p>Fill in the details to send an enquiry on WhatsApp.</p>
+ <form onsubmit="sendOrder(event)">
+  <input id="name" placeholder="Your Name" required>
+  <input id="phone" type="tel" placeholder="Your Phone Number" required>
+  <select id="service" required><option value="">Select Service</option><option>Graphic Design</option><option>Video Editing</option><option>Website Making</option><option>Logo Design</option><option>Social Media Services</option><option>AI Services</option></select>
+  <textarea id="details" placeholder="Describe your requirements" rows="4" required></textarea>
+  <select id="contactNumber" required><option value="">Choose WhatsApp Number</option><option value="919560664410">9560664410</option><option value="919289621101">9289621101</option></select>
+  <button type="submit">Send Enquiry on WhatsApp</button>
+ </form>
+</section>
+<section><h2>Frequently Asked Questions</h2>
+ <div class="faq"><b>How can I order?</b><p>Fill in the form and send your enquiry on WhatsApp.</p></div>
+ <div class="faq"><b>Are prices fixed?</b><p>Prices depend on project requirements. Confirm before ordering.</p></div>
+</section>
+<footer><h3>👑 ASHHAR DIGITAL BUSINESS</h3><p>Learn • Create • Earn</p><p>WhatsApp: 9560664410 | 9289621101</p><p>© 2026 All Rights Reserved</p></footer>
+<script>
+function filterServices(){const q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#serviceList .card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none')}
+function sendOrder(e){e.preventDefault();const n=document.getElementById('contactNumber').value;const msg=`New Business Enquiry\nName: ${document.getElementById('name').value}\nPhone: ${document.getElementById('phone').value}\nService: ${document.getElementById('service').value}\nDetails: ${document.getElementById('details').value}`;window.open(`https://wa.me/${n}?text=${encodeURIComponent(msg)}`,'_blank')}
+</script>
+</body>
+</html>
